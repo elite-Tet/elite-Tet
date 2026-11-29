@@ -15,6 +15,9 @@
 <a href="https://coffee.tetelite.site">
   <img src="https://img.shields.io/badge/Live_Demo-CoffeeHybrid-231b15?style=for-the-badge&logo=coffeescript&logoColor=f59a62" alt="CoffeeHybrid" />
 </a>
+<a href="https://github.com/TetElite">
+  <img src="https://img.shields.io/badge/Previous_GitHub-@TetElite-1a1613?style=for-the-badge&logo=github&logoColor=f59a62" alt="Previous GitHub Account" />
+</a>
 <a href="https://www.linkedin.com/in/tet-elite-032ba13b7">
   <img src="https://img.shields.io/badge/LinkedIn-Tet_Elite-1a1613?style=for-the-badge&logo=linkedin&logoColor=74a1f5" alt="LinkedIn" />
 </a>
@@ -28,6 +31,9 @@
 </div>
 
 <br/>
+
+> [!NOTE]
+> **Account notice:** I lost access to my previous GitHub account — this (`@elite-Tet`) is my new active account. You can still browse my earlier repositories and commit history at **[github.com/TetElite](https://github.com/TetElite)**.
 
 ---
 
@@ -43,11 +49,12 @@
   "name": "Tet Elite",
   "aka": "fright",
   "studying": "B.Sc. Software Engineering, Year 4 @ CADT",
-  "interned": "Mobile Developer Intern (Frontend) @ Bongkert Solution Co., Ltd",
+  "interned": "Mobile Developer Intern (Frontend) @ Bongkert Solution Co., Ltd (Apr–Sep 2026)",
   "heading": ["Full-stack Development", "Game Development"],
   "speaks": ["Khmer (native)", "English"],
   "location": "Phnom Penh, Cambodia",
-  "portfolio": "https://tetelite.site"
+  "portfolio": "https://tetelite.site",
+  "previous_github": "https://github.com/TetElite"
 }
 ```
 
@@ -80,7 +87,7 @@
 
 ### `04 // journey`
 
-- **`2026 · 6 mos`** — **Mobile Developer Intern (Frontend)** @ *Bongkert Solution Co., Ltd*
+- **`Apr – Sep 2026 · 6 mos`** — **Mobile Developer Intern (Frontend)** @ *Bongkert Solution Co., Ltd*
 - **`Year 1 → Now`** — **B.Sc. Software Engineering** @ *CADT (Cambodia Academy of Digital Technology)*
 - **`Volunteering`** — **Event Crew** · *Ganzberg concerts ×2 · Pedal for the Planet ×1 · Wood event ×2 (with team)*
 - **`On the side`** — **Content Creation** · *Making videos with friends*
